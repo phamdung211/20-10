@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chúc mừng Ngọc Anh - 20/10 🌹</title>
+    <style>
+      /* Reset & body */
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      }
+
+      body {
+        background: linear-gradient(135deg, #ffe6f0, #ffd6e7);
+        color: #444;
+        line-height: 1.6;
+        padding: 20px;
+      }
+
+      /* Container chính */
+      .article-container {
+        max-width: 800px;
+        background: #fff;
+        margin: 40px auto;
+        border-radius: 20px;
+        box-shadow: 0 6px 25px rgba(255, 105, 180, 0.3);
+        overflow: hidden;
+        animation: fadeIn 1.2s ease-in-out;
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* Header */
+      header {
+        background: linear-gradient(135deg, #ff80ab, #ffb6c1);
+        color: white;
+        padding: 24px;
+        text-align: center;
+      }
+
+      header h1 {
+        font-size: 2.2rem;
+        letter-spacing: 1px;
+      }
+
+      /* Ảnh chính */
+      .article-image {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      /* Nội dung bài viết */
+      .article-content {
+        padding: 24px;
+        text-align: center;
+        background: #fff5f8;
+      }
+
+      .article-content h2 {
+        margin-bottom: 12px;
+        color: #ff4d88;
+        font-size: 1.8rem;
+      }
+
+      .article-content p {
+        margin-bottom: 16px;
+        text-align: justify;
+        color: #555;
+        font-size: 1.05rem;
+      }
+
+      /* Footer */
+      footer {
+        padding: 16px;
+        text-align: center;
+        background: #ffeaf1;
+        border-top: 1px solid #ffd6e7;
+        font-size: 0.95rem;
+        color: #777;
+      }
+
+      /* Hiệu ứng trái tim */
+      .hearts {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        pointer-events: none;
+        z-index: 10;
+      }
+
+      .heart {
+        position: absolute;
+        color: #ff6699;
+        font-size: 22px;
+        animation: float 6s linear infinite;
+        opacity: 0.8;
+      }
+
+      @keyframes float {
+        0% {
+          transform: translateY(100vh) scale(0.8);
+          opacity: 1;
+        }
+        100% {
+          transform: translateY(-10vh) scale(1.2);
+          opacity: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="article-container">
+      <header>
+        <h1>🌹 Gửi đến Ngọc Anh lời chúc 20/10 ngọt ngào nhất 🌹</h1>
+      </header>
+
+      <!-- Ảnh Ngọc Anh -->
+      <img
+        class="article-image"
+        src="assets/phamngocanh.png"
+        alt="Ngọc Anh xinh đẹp trong ngày 20/10"
+      />
+
+      <div class="article-content">
+        <h2>💖 Chúc Ngọc Anh một ngày 20/10 thật đặc biệt 💖</h2>
+        <p>
+          Nhân ngày Phụ nữ Việt Nam 20/10, anh chúc <strong>Ngọc Anh</strong>
+          luôn rạng rỡ, tự tin và hạnh phúc như đóa hồng buổi sớm.
+        </p>
+        <p>
+          Chúc em luôn giữ nụ cười tươi, trái tim ấm áp và gặp nhiều may mắn
+          trên con đường em chọn. Mỗi ngày trôi qua đều thật xinh đẹp — như
+          chính em vậy 🌸
+        </p>
+        <p style="font-style: italic; color: #ff4d88">
+          "Có những người như hoa, chỉ cần mỉm cười thôi cũng khiến cuộc sống
+          rực rỡ hơn."
+        </p>
+        <p>
+          💐
+          <strong>Chúc mừng ngày Phụ nữ Việt Nam 20/10, Ngọc Anh nhé!</strong>
+          💐
+        </p>
+      </div>
+
+      <footer>© 2025 - Gửi đến Ngọc Anh lời chúc từ Dũng 💞</footer>
+    </div>
+
+    <!-- Hiệu ứng trái tim bay -->
+    <div class="hearts" id="hearts"></div>
+
+    <script>
+      const heartsContainer = document.getElementById("hearts");
+
+      function createHeart() {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = Math.random() * 2 + 4 + "s";
+        heart.innerHTML = "💖";
+        heartsContainer.appendChild(heart);
+
+        setTimeout(() => heart.remove(), 6000);
+      }
+
+      setInterval(createHeart, 400);
+    </script>
+  </body>
+</html>
